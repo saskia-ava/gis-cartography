@@ -25,7 +25,7 @@
 
 准备 Python 3.11–3.13 和中文字体。首次制图时，启动脚本会在用户缓存目录创建独立虚拟环境并从 PyPI 安装依赖。在线获取边界还需要 curl。中文缺字时，可将环境变量 `GIS_FONT` 设为可用中文字体文件的绝对路径。
 
-在项目根目录执行以下命令，将 Skill 安装到当前项目。私有仓库需要账号具备读取权限。
+在项目根目录执行以下命令，将 Skill 安装到当前项目。
 
 ```bash
 git clone https://github.com/saskia-ava/gis-cartography.git .agents/skills/gis-cartography
