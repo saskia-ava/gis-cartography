@@ -1,0 +1,23 @@
+{
+  "香港十八区": {
+    "path": "https://www.had.gov.hk/psi/hong-kong-administrative-boundaries/hksar_18_district_boundary.json",
+    "issuer": "香港特別行政區政府民政事務總署",
+    "version": "HAD · 在线快照",
+    "title": "香港十八区行政界线（含海域）",
+    "id": "地區號碼",
+    "name": "地區",
+    "expected": 18
+  },
+  "rhode-island": {
+    "type": "arcgis",
+    "path": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/State_County/MapServer/0",
+    "issuer": "U.S. Census Bureau",
+    "version": "TIGERweb · State / County · Current",
+    "title": "Rhode Island",
+    "id": "GEOID",
+    "name": "NAME",
+    "filter": ["STATE", "44"],
+    "codes": ["44"],
+    "expected": 1
+  }
+}
